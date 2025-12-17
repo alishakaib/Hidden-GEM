@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Protected Link</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f0f0f;
+            color: white;
+            text-align: center;
+            padding-top: 100px;
+        }
+        input, button {
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 16px;
+        }
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Restricted Content</h2>
+<p>This content is protected by ali shakaib. Enter a cute password to continue.</p>
+
+<input type="Madam g password lekhen koi.. ::" id="pass" placeholder="Enter password">
+<br>
+<button onclick="check()">Unlock</button>
+
+<script>
+function check() {
+    let p = document.getElementById("pass").value;
+    if (p === "miss canada") {
+        window.location.href = "https://www.youtube.com/watch?v=mEvV8jsBOsI";
+    } else {
+        alert("Wrong password");
+    }
+}
+</script>
+
+</body>
+</html>
